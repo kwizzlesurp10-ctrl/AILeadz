@@ -1380,7 +1380,6 @@ export function buildOpenApiSpec(reqOrOrigin?: Request | string): Record<string,
         summary: `${sku.title} (${sku.priceDisplay} USDC)`,
         description: `${sku.description} Requires real x402 v2 Base USDC payment verified by facilitator.`,
         operationId: sku.mcpTool,
-        security: [{ x402Payment: [] }],
         "x-payment-info": {
           price: {
             mode: "fixed",
@@ -1461,16 +1460,6 @@ export function buildOpenApiSpec(reqOrOrigin?: Request | string): Record<string,
     },
     servers: [{ url: origin }],
     paths,
-    components: {
-      securitySchemes: {
-        x402Payment: {
-          type: "apiKey",
-          in: "header",
-          name: X402_PAYMENT_HEADER,
-          description: `Base64-encoded x402 v2 Base USDC payment payload (${X402_NETWORK}, asset ${X402_ASSET}, payTo ${X402_PAY_TO}) verified via facilitator.`,
-        },
-      },
-    },
   };
 }
 

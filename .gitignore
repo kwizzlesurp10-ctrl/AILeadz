@@ -96,3 +96,5 @@ web/out/
 web/next-env.d.ts
 web/tsconfig.tsbuildinfo
 .vercel/
+.vercel
+.env*
