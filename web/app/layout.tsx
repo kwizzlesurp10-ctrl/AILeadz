@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
-
 export const metadata: Metadata = {
-  title: "ClawWork — AI Agent Survival",
-  description: "Self-hostable SaaS for running and monitoring AI agents.",
+  title: "AILeadz — AI Lead & Yield Intelligence x402 Gateway",
+  description:
+    "Pay-per-call AI lead scoring, deterministic BLS task valuation, LiveBench economic survival yield analytics, and Base Mainnet USDC x402 + MCP gateway.",
 };
 
 export default function RootLayout({
@@ -16,7 +14,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body className="font-sans antialiased bg-slate-950 text-slate-100">
+        {children}
+      </body>
     </html>
   );
 }

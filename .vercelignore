@@ -1,0 +1,17 @@
+# Exclude massive simulation artifacts & non-Next.js directories from Vercel upload
+livebench/data/agent_data/
+livebench/data/tasks/
+eval/
+frontend/
+assets/
+gdpval/
+nanobot/
+clawmode_legacy/
+node_modules/
+web/node_modules/
+web/.next/
+web/.test-dist/
+.git/
+*.zip
+*.mp4
+*.gif

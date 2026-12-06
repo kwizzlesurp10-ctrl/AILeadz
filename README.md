@@ -174,6 +174,43 @@ Turn ClawWork into a self-hostable SaaS with auth, PostgreSQL, and Stripe:
 - **Deploy guide:** See [DEPLOY_RAILWAY.md](DEPLOY_RAILWAY.md) for a **~5 minute** Railway (or Fly.io / Render) deploy with Docker, env vars, and migrations.
 - **New app:** Next.js 14+ app in `web/` (auth, dashboard shell); Drizzle schema in `packages/db/`; Docker Compose at repo root.
 
+---
+
+## ⚡ AILeadz x402 Monetization & Yield Gateway (Base Mainnet USDC)
+
+AILeadz packages its **44 BLS occupations**, **220 GDPVal tasks** (`$57,078.70` total pool), and **9-agent LiveBench survival benchmarks** into a **zero-mock, fail-closed x402 v2 + Streamable HTTP MCP gateway** inside `web/` (`/`), settling in **Base Mainnet USDC** (`eip155:8453`, `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`) to `0x0d25A44f74868eCE53B305C97139CF4B62963410`.
+
+### Paid x402 SKUs & MCP Tools
+
+| SKU | HTTP Endpoint | MCP Tool | Price (USDC) | Capabilities |
+|---|---|---|---|---|
+| `lead-score` | `POST /api/x402/lead-score` | `aileadz_score_lead` | `$0.02` | ICP fit (`0–100`), `A/B/C` priority, BLS automation `$/hr`, ROI multiple, upstream enrichment plan |
+| `task-quote` | `POST /api/x402/task-quote` | `aileadz_quote_task` | `$0.01` | Deterministic TypeScript `TaskClassifier` BLS wage quote & margin vs LiveBench agents |
+| `benchmark-yield` | `POST /api/x402/benchmark-yield` | `aileadz_benchmark_yield` | `$0.05` | 9-agent survival & yield analytics + untapped occupation pool |
+| `property-lead-brief` | `POST /api/x402/property-lead-brief` | `aileadz_property_lead_brief` | `$0.03` | Real-estate lead brief composed with `x402-mcp` + `civicpulse-402` |
+| `geo-lead-audit` | `POST /api/x402/geo-lead-audit` | `aileadz_geo_lead_audit` | `$0.04` | GEO/vendor-trust audit composed with `apexseo-geo-mcp`, `x402-crediting-swarm`, `x402orcle` |
+| `market-lead-signal` | `POST /api/x402/market-lead-signal` | `aileadz_market_lead_signal` | `$0.03` | Treasury & Base execution signal with `alpha-sentinel` + `x402-mcp` (integer micro-USD floor BPS math) |
+
+### Free Discovery & Streamable HTTP MCP Surfaces
+
+- `GET /` — AILeadz x402 Yield Hub UI (6-SKU catalog, 9-agent leaderboard, zero-mock `402` challenge & real `PAYMENT-SIGNATURE` tester, non-spending `discover` upstream probe)
+- `GET /api/health`, `GET /api/x402/catalog`, `GET /api/x402/upstreams`, `POST /api/x402/upstreams/probe`
+- `GET /mcp` & `GET /mcp/` (`200 OK` JSON server card without `308` redirect), `POST /mcp` (JSON-RPC 2.0 Streamable HTTP)
+- `/.well-known/x402`, `/.well-known/mcp.json`, `/.well-known/mcp/server-card.json`, `/.well-known/agent-card.json`, `/.well-known/agent.json`, `/.well-known/api-catalog.json`, `/openapi.json`, `/llms.txt`, `/server.json`
+
+### Zero-Mock Facilitator Verification & Local Commands
+
+Payments are verified strictly against a live Base Mainnet x402 v2 facilitator (auto-selecting Coinbase CDP `https://api.cdp.coinbase.com/platform/v2/x402` when `CDP_API_KEY_ID`/`CDP_API_KEY_SECRET` are set, else PayAI `https://facilitator.payai.network`, or explicit `X402_FACILITATOR_URL`) with fail-closed HTTP `402` responses and bounded per-instance nonce replay protection. See [DEPLOY_VERCEL.md](DEPLOY_VERCEL.md) for $0 Vercel Hobby deployment.
+
+```bash
+npm install
+npm run typecheck -w clawwork-web
+npm run test -w clawwork-web
+npm run build:web
+```
+
+**Operator Identity:** Keith S. — `kwizzlesurp.com · Sevtech · Dragon&PandaDuo` (`https://kwizzlesurp.com`, `kwizzlesurp10@gmail.com`, `Minneapolis, MN, USA`)
+
 **Example console output:**
 
 ```

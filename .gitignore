@@ -5,7 +5,7 @@ PROJECT.md
 SETUP.md
 dev/
 docs/
-tests/
+/tests/
 e2b-templates/
 clawmode_legacy
 *.env
@@ -27,7 +27,7 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
+/lib/
 lib64/
 parts/
 sdist/
@@ -88,3 +88,11 @@ clawmode_legacy/
 
 # External dependencies (installed separately)
 nanobot/
+
+# Web build & test outputs
+web/.next/
+web/.test-dist/
+web/out/
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
+.vercel/

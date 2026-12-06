@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": false,
+    "outDir": ".test-dist",
+    "rootDir": "."
+  },
+  "include": [
+    "lib/**/*.ts",
+    "app/api/health/**/*.ts",
+    "app/api/x402/**/*.ts",
+    "app/api/mcp/**/*.ts",
+    "app/api/well-known/**/*.ts",
+    "app/api/openapi/**/*.ts",
+    "app/api/llms/**/*.ts",
+    "data/**/*.json",
+    "tests/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    ".next",
+    ".test-dist"
+  ]
+}
